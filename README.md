@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there! 👋 I'm Ayush Raj
 
-<!--
-**ayush13z/ayush13z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | Aspiring Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a computer applications student interested in programming and technology. I enjoy learning new concepts and building small projects to improve my coding skills.
+
+### 💻 About Me
+- 🎓 Currently pursuing BCA.
+- 🐍 Learning Python.
+- 🚀 Exploring programming and software development.
+- 🏓 Built a two-player Pong Game using Python.
+
+### 🛠️ Technologies
+- Python
+- Turtle Graphics
+- Object-Oriented Programming
+
+### 📂 My Projects
+- [Pong Game – Python](https://github.com/ayush13z/Pong-Game-Python)
+
+### 🔗 Connect with Me
+- [LinkedIn](https://www.linkedin.com/in/ayush-raj-274985455/)
+
+---
+
+*Thanks for visiting my profile! 😊*
